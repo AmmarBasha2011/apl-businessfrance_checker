@@ -1,0 +1,20 @@
+{
+  "name": "businessfrance_checker",
+  "package": "businessfrance-checker",
+  "version": "1.0.0",
+  "title": "مكتبة businessfrance_checker — مكتبة businessfrance_checker للغة APL للغة APL",
+  "description": "مكتبة businessfrance_checker للغة APL. كلمات عربية للغة APL تلف حزمة businessfrance_checker.",
+  "entry": "businessfrance_checker_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "businessfrance-checker"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "businessfrance_checker"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-businessfrance_checker"
+}
