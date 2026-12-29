@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة businessfrance_checker للغة APL
 
 مكتبة businessfrance_checker للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `businessfrance_checker`.
